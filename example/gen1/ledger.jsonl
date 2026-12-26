@@ -1,0 +1,3 @@
+{"at": "2026-12-26T19:56:02Z", "event": "init", "generation": 1, "wearer": "Example Wearer"}
+{"at": "2026-12-26T19:56:02Z", "event": "tally", "tally": "clean", "why": "Venue list delivered: 12 venues read at their own pages, 9 cleared."}
+{"at": "2026-12-26T19:56:02Z", "event": "tally", "tally": "mistake", "why": "Posted the draft before checking it against the venue rules. Caught on review; t"}
