@@ -1,0 +1,6 @@
+{"at": "2026-12-26T19:56:02Z", "event": "init", "generation": 1, "wearer": "Example Wearer"}
+{"at": "2026-12-26T19:56:02Z", "event": "tally", "tally": "clean", "why": "Venue list delivered: 12 venues read at their own pages, 9 cleared."}
+{"at": "2026-12-26T19:56:02Z", "event": "tally", "tally": "mistake", "why": "Posted the draft before checking it against the venue rules. Caught on review; t"}
+{"at": "2026-12-26T19:56:03Z", "event": "tally", "tally": "clean", "why": "handover held its floor \u2014 pack verified at inherit"}
+{"at": "2026-12-26T19:56:03Z", "event": "inherit", "floor": "Venue list verified at source: 12 read, 9 cleared. Draft post is DOWN and must be re-checked before anything posts.", "from_generation": 1, "generation": 2, "missed": "NOTHING-FOUND", "standing_question": "What did the one before me miss?", "wearer": "Example Successor"}
+{"at": "2026-12-26T19:56:03Z", "event": "tally", "tally": "clean", "why": "Draft re-checked against the venue rules at the source: clean. Posted."}
