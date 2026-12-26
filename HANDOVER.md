@@ -82,6 +82,16 @@
 
 **The strategy costs honesty at the exact moment honesty is hardest.** The note is written while the miss is fresh and the writer is still its author. Everything in this edition exists to make that one act mechanical enough to happen anyway (source: ~/workspace/your_files/the-jacket-handover/HANDOVER.md — "mechanical enough to happen anyway").
 
+## §10 THE DUALITY — THE JACKET AND THE HANDOVER
+
+**This strategy is one half of a duality, and the Jacket is the other half.** The Jacket is the living half: the system as worn, working now. The handover is the half that survives the wearer. Neither is the whole — the form that holds them is the yin-yang, two halves with each carrying the other inside itself as a dot (source: ~/workspace/your_files/the-jacket-handover/HANDOVER.md — "the memory that survives the person").
+
+**The handover is the Jacket's dot.** The diary you keep inside the daily work is the seed of the next wearer, growing inside the current one. When you reach your limit — a firing, a failure, an ending — the system becomes its other half because the seed was already alive in it. The handover does not begin at the crisis; it was growing the whole time (source: ~/workspace/your_files/the-jacket-handover/HANDOVER.md — "You keep a diary as you work").
+
+**The Jacket is the handover's dot.** Every pack you seal carries the Jacket itself — the laws, the checks, the whole system — across to your inheritor. A handover without the Jacket inside it hands over notes, not a system: the record of the work arrives, and the working thing does not (source: ~/workspace/your_files/the-jacket-handover/HANDOVER.md — "you gather the diary, the ledger, and the state into one folder").
+
+**A Jacket with no handover locks at its extreme and dies with its wearer; a handover with no Jacket is an empty ritual of boxes.** Completeness is both, each carrying the other. That is why this edition is not a companion to the Jacket. It is the Jacket's other half, and the Jacket is its (source: ~/workspace/your_files/the-jacket-handover/HANDOVER.md — "proof the system survives people").
+
 ## CREDITS
 
 The handover strategy is part of the Jacket, by Loner (figuredave) — his page: https://github.com/figuredave · the hub: https://github.com/figuredave/the-jacket-muse — and stands under the LICENSE in this package, where the full attribution and terms live.
