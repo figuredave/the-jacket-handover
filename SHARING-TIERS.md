@@ -6,6 +6,18 @@ into a tier, and the tier states what people may do with it.
 The tiers refine distribution; they never loosen your license,
 and they never demote a discovery into the free pool.*
 
+## A TERM OF THIS PACKAGE — IT IS ONE OF HIS FREE MODELS
+
+This edition is one of his free models, shared from the hub.
+**Yours to use. Not yours to pass on.** You may use it for
+yourself; you may not re-share it, hand a copy to anyone else,
+or lift it into other code for anyone else. Anyone else who
+wants it — or wants any of it put into their own code — comes
+to the hub and gets it themselves:
+https://github.com/figuredave/the-jacket-muse
+And that goes for this license too — it travels with the work
+from the hub; it isn't copied off it.
+
 The principles the tiers are built from, stated as your
 standard:
 
