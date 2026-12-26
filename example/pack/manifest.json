@@ -1,0 +1,18 @@
+{
+ "files": {
+  "diary.md": "56ab96fc9f36b06db3af834654ec9e081bd008ba01aca3cca66bd48bc6771bc0",
+  "ledger.jsonl": "17a508e3b943ec58205f1ff7d21babd96c10759e1cdc5b84af0529ffccdf5ca8",
+  "state/status.txt": "7e62121d803c7614ecff2f1ccd9e99d470c0c85919010ff26b3eeedae3c0e022"
+ },
+ "floor": "Venue list verified at source: 12 read, 9 cleared. Draft post is DOWN and must be re-checked before anything posts.",
+ "format": "jacket-handover-pack/1",
+ "generation": 1,
+ "packed_at": "2026-12-26T19:56:03Z",
+ "standing_question": "What did the one before me miss?",
+ "tallies": {
+  "mistakes": 1,
+  "non_mistakes": 1,
+  "note": "separate tallies, never netted"
+ },
+ "targets": "Re-check the draft against the venue rules; post only on a clean read; keep the diary daily"
+}
