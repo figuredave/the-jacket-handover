@@ -92,6 +92,16 @@
 
 **A Jacket with no handover locks at its extreme and dies with its wearer; a handover with no Jacket is an empty ritual of boxes.** Completeness is both, each carrying the other. That is why this edition is not a companion to the Jacket. It is the Jacket's other half, and the Jacket is its (source: ~/workspace/your_files/the-jacket-handover/HANDOVER.md — "proof the system survives people").
 
+## §11 THE JACKET IN BRIEF — THE SYSTEM THIS STRATEGY HANDS OVER
+
+**§10 names the obligation; this section discharges it.** A pack sealed from this edition carries the Jacket in brief — the laws and the checks, compressed, standing here so this package is whole on its own. The whole Jacket, unabridged, lives at the hub named in the credits; this brief is its seed, not its substitute (source: ~/workspace/your_files/the-jacket-handover/HANDOVER.md — "the laws, the checks, the whole system").
+
+**The laws, in brief.** Verify at the original source, never at a copy or a summary. A cause is read from evidence or it stands unknown — a guessed cause is a lie about the work. Nothing is done twice: the record is checked before the act, and what the record already holds is never re-derived from memory. A claim ships with its proof or it does not ship. Finished means recorded — entered in the ledger where a successor can find it; work that exists only in a conversation does not count as done. Standards only rise: a later version of anything is better than the one before it, or the difference is named and owned (source: ~/workspace/your_files/the-jacket-handover/HANDOVER.md — "The laws, in brief").
+
+**The checks, in brief.** A gate stands before any consequential act, and it reads evidence, not confidence — the act waits until the readings stand. Consequential acts carry a second factor: a one-time verification from a different hand than the one acting, so no irreversible step rests on a single check. What is artificial is labeled as artificial, at the moment it is made, and kept separate from the real. And every rule the wearer lives under is written down where the next wearer can read it — a law that exists only in the current wearer's head is a law already lost (source: ~/workspace/your_files/the-jacket-handover/HANDOVER.md — "The checks, in brief").
+
+**Why the brief rides inside the strategy.** The inheritor of a handover built on this edition receives two things in one package: the method for taking over (§§1–8) and the system being taken over (this section). Either one alone fails the duality §10 states — the method without the system hands over an empty ritual, and the system without the method arrives with no way to survive its next change of hands (source: ~/workspace/your_files/the-jacket-handover/HANDOVER.md — "an empty ritual of boxes").
+
 ## CREDITS
 
 The handover strategy is part of the Jacket, by Loner (figuredave) — his page: https://github.com/figuredave · the hub: https://github.com/figuredave/the-jacket-muse — and stands under the LICENSE in this package, where the full attribution and terms live.
